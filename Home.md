@@ -2,7 +2,7 @@
 
 Les exercices et LAB customisés pour l'ISEIG sont repris de sources souvent existantes, et adaptées selon les besoins et meilleures pratiques par les formateurs collaborant avec l'ISEIG.
 
-## Microsoft
+## Les outils Microsoft
 ### Office 365
 Les LABs des formations se font à chaque session
 * [Enable and Manage Office 365](https://github.com/Pascal-KOTTE/20347-Enabling-and-Managing-Office365)
@@ -10,7 +10,7 @@ Les LABs des formations se font à chaque session
 Le LAB permanent de l'ISEIG (Office Education, apprenants et enseignants, comptes dédiés possibles)
 * [intro LAB Office 365 @ISEIG](https://github.com/CloudReady-ch/ISEIG-LAB/blob/master/Office365/0.intro.md)
 
-### MS project
+### MS Project, les formations
 * Les bases de la gestion de projet (avec application via MS-Project) [PDF v2016](http://www.iseig.ch/images/cours/gp/microsoft_project_2016_introduction_iseig.pdf)
 * Prise en main pour manager de projet (Chefs de projets) [PDF v2016](http://www.iseig.ch/images/cours/gp/microsoft_project_2016_prise%20en%20main_iseig.pdf)
 
