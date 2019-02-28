@@ -11,8 +11,8 @@ Le LAB permanent de l'ISEIG (Office Education, apprenants et enseignants, compte
 * [intro LAB Office 365 @ISEIG](https://github.com/CloudReady-ch/ISEIG-LAB/blob/master/Office365/0.intro.md)
 
 ### MS project
-* Les bases de la gestion de projet (avec application via MS-Project) [PDF](http://www.iseig.ch/images/cours/gp/microsoft_project_2016_introduction_iseig.pdf)
-* Prise en main pour manager de projet (Chefs de projets) [PDF](http://www.iseig.ch/images/cours/gp/microsoft_project_2016_prise%20en%20main_iseig.pdf)
+* Les bases de la gestion de projet (avec application via MS-Project) [PDF v2016](http://www.iseig.ch/images/cours/gp/microsoft_project_2016_introduction_iseig.pdf)
+* Prise en main pour manager de projet (Chefs de projets) [PDF v2016](http://www.iseig.ch/images/cours/gp/microsoft_project_2016_prise%20en%20main_iseig.pdf)
 
 Les 2 modules utilisent les mêmes exercices: 
 * https://github.com/CloudReady-ch/ISEIG-LAB/tree/master/MS-Project
