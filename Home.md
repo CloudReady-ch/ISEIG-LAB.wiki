@@ -10,4 +10,5 @@ Les exercices et LAB customisés pour l'ISEIG sont repris de sources souvent exi
 * Les bases de la gestion de projet (avec application via MS-Project)
 * Prise en main pour manager de projet (Chefs de projets)
 
-Les 2 modules utilisent les mêmes exercices: https://github.com/CloudReady-ch/ISEIG-LAB/tree/master/MS-Project
+Les 2 modules utilisent les mêmes exercices: 
+* https://github.com/CloudReady-ch/ISEIG-LAB/tree/master/MS-Project
