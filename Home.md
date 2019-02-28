@@ -6,6 +6,7 @@ Les exercices et LAB customisés pour l'ISEIG sont repris de sources souvent exi
 ### Office 365
 Les LABs des formations
 * [Enable and Manage Office 365](https://github.com/Pascal-KOTTE/20347-Enabling-and-Managing-Office365)
+
 Le LAB de l'ISEIG
 * [intro LAB Office 365 @ISEIG](https://github.com/CloudReady-ch/ISEIG-LAB/blob/master/Office365/0.intro.md)
 
